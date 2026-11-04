@@ -1,0 +1,299 @@
+body {
+  margin: 0;
+  padding: 2px;
+  padding-left: 16%;
+  padding-right: 19%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+nav {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(
+    10px
+  ); /*we can also add brightness to this backdrop filter blur(10px) brightness(1.2)*/
+  -webkit-backdrop-filter: blur(10px);
+}
+/*top logo of ultraedit*/
+.nn {
+  background: none;
+  height: 80px;
+  width: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+/*text thats next to logo*/
+.col {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.nn h1 {
+  margin: 0;
+}
+.nn p {
+  margin: 0;
+  font-size: 12px;
+  color: gray;
+}
+/*navigation bar (prodict pricing about)*/
+.nan {
+  background: none;
+  height: 80px;
+  width: auto;
+  flex: 1;
+  display: flex;
+  justify-content: end;
+  padding-right: 50px;
+  align-items: center;
+}
+.nan ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+}
+.nan ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 490;
+  
+}
+.nan ul li a:hover{
+    text-decoration:underline;
+    text-underline-offset:5px;
+    text-decoration-color:rgb(93, 190, 161);
+    text-decoration-thickness:2px;
+  }
+.image {
+  height: 80px;
+  /* width: 80px; */
+}
+select {
+  margin-left: 5px;
+  border: none;
+}
+/*title below nav bar*/
+.ttl {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 50px;
+  padding: 5px;
+  width: 65%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.ttl img {
+  height: 20px;
+}
+
+/*download button (big one)*/
+#btn {
+  width: 300px;
+  background-color: rgb(63, 185, 201);
+  color: white;
+  border: none;
+  box-shadow: 2px 2px 5px gray;
+  padding: 8px;
+  border-radius: 5px;
+}
+#btn:hover {
+  background-color: rgb(45, 136, 149);
+  cursor: pointer;
+}
+#btn a {
+  text-decoration: none;
+  color: white;
+}
+.ttl p:first-child {
+  font-size: 26px;
+  font-weight: 600;
+}
+.img {
+  display: flex;
+  height: 45px;
+  padding: 20px;
+  gap: 10px;
+}
+.img img {
+  height: 100%;
+  width: auto;
+}
+.img p {
+  margin: 2px;
+  font-size: 20px;
+  font-weight: 500;
+  color: rgb(42, 41, 41);
+}
+.box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+  text-align: center;
+}
+.box1 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+.lan1 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 20px;
+  padding-bottom: 30px;
+}
+.lan {
+  text-align: center;
+  font-weight: 700;
+  font-size: 20px;
+  padding-bottom: 25px;
+}
+.lan p {
+  margin: 2px;
+  font-weight: lighter;
+  font-size: 14px;
+  color: rgb(75, 74, 74);
+}
+
+.btn {
+  width: 130px;
+  background-color: rgb(45, 136, 149);
+  color: white;
+  border: none;
+  box-shadow: 1.5px 1.5px 3.5px gray;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  align-items: center;
+  cursor: pointer;
+}
+.green {
+  background-color: rgb(45, 149, 59);
+}
+.btn a {
+  text-decoration: none;
+  color: white;
+}
+.btn:hover {
+  background-color: rgb(89, 166, 143);
+  cursor: pointer;
+}
+.box2 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box3 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box4 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box5 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box6 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box7 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box8 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box9 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+
+.box10 {
+  padding: 20px;
+  background-color: rgb(249, 247, 247);
+  border-radius: 12px;
+  height: 100px;
+}
+@media screen and (max-width: 1200px) {
+  body {
+    padding-left: 50px;
+    padding-right: 50px;
+  }
+
+  .box {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns instead of 3 */
+  }
+
+  .ttl {
+    width: 85%;
+  }
+}
+@media screen and (max-width: 900px) {
+  body {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+
+  .nan ul {
+    gap: 15px;
+    padding: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .ttl {
+    width: 95%;
+  }
+
+  #btn {
+    width: 90%;
+  }
+
+  .box {
+    grid-template-columns: 1fr;
+  }
+}
